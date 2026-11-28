@@ -27,7 +27,8 @@ void on_center_button() {
 void initialize() {
 	pros::lcd::initialize();
 	pros::lcd::set_text(1, "Hello PROS User!");
-
+  GripperPivot.set_brake_mode(pros::E_MOTOR_BRAKE_HOLD);
+  GripperPivot.set_zero_position(0);
 	pros::lcd::register_btn1_cb(on_center_button);
 }
 
