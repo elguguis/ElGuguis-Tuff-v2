@@ -1,0 +1,28 @@
+{
+  "configurations": [
+    {
+      "name": "windows-clang-arm64",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "c:\\Users\\ringe\\Documents\\VS Code\\Vex\\Tuff Guguis v1\\include"
+      ],
+      "defines": [
+        "_DEBUG",
+        "UNICODE",
+        "_UNICODE"
+      ],
+      "compilerPath": "c:\\Users\\ringe\\AppData\\Roaming\\Code\\User\\globalStorage\\sigbots.pros\\install\\pros-toolchain-windows\\usr\\bin\\arm-none-eabi-g++",
+      "cStandard": "gnu11",
+      "cppStandard": "gnu++20",
+      "intelliSenseMode": "gcc-arm",
+      "browse": {
+        "path": [
+          "c:\\Users\\ringe\\Documents\\VS Code\\Vex\\Tuff Guguis v1"
+        ],
+        "limitSymbolsToIncludedHeaders": true,
+        "databaseFilename": ""
+      }
+    }
+  ],
+  "version": 4
+}
