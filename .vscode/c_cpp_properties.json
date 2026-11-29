@@ -4,7 +4,8 @@
       "name": "windows-clang-arm64",
       "includePath": [
         "${workspaceFolder}/**",
-        "c:\\Users\\ringe\\Documents\\VS Code\\Vex\\Tuff Guguis v1\\include"
+        "c:\\Users\\ringe\\Documents\\VS Code\\Vex\\Tuff Guguis v1\\include",
+        "c:\\Users\\ringe\\Documents\\VS Code\\Vex\\ElGuguis Tuff v2\\include"
       ],
       "defines": [
         "_DEBUG",
@@ -17,7 +18,7 @@
       "intelliSenseMode": "gcc-arm",
       "browse": {
         "path": [
-          "c:\\Users\\ringe\\Documents\\VS Code\\Vex\\Tuff Guguis v1"
+          "c:\\Users\\ringe\\Documents\\VS Code\\Vex\\ElGuguis Tuff v2"
         ],
         "limitSymbolsToIncludedHeaders": true,
         "databaseFilename": ""
