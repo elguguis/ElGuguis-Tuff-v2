@@ -14,5 +14,7 @@ pros::Motor Funnel2(15, pros::v5::MotorGears::green, pros::v5::MotorEncoderUnits
 pros::MotorGroup left_mg({-1, -2, -3,-4});    // Creates a motor group with forwards ports 1 & 3 and reversed port 2
 pros::MotorGroup right_mg({6,7,8,9});
 
+pros::IMU imu(16);
+
 level actual_level = level::L1;
 tower actual_tower = tower::SMALL;

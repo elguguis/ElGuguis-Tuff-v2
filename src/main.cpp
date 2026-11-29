@@ -31,6 +31,14 @@ void initialize() {
   GripperPivot.set_brake_mode(pros::E_MOTOR_BRAKE_HOLD);
   GripperPivot.set_zero_position(0);
 	pros::lcd::register_btn1_cb(on_center_button);
+  left_mg.set_gearing(pros::E_MOTOR_GEAR_BLUE);
+  right_mg.set_gearing(pros::E_MOTOR_GEAR_BLUE);
+  left_mg.set_encoder_units(pros::E_MOTOR_ENCODER_DEGREES);
+  right_mg.set_encoder_units(pros::E_MOTOR_ENCODER_DEGREES);
+  left_mg.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
+  right_mg.set_brake_mode(pros::E_MOTOR_BRAKE_BRAKE);
+  imu.reset(true);
+
 }
 
 /**
@@ -62,7 +70,9 @@ void competition_initialize() {}
  * will be stopped. Re-enabling the robot will restart the task, not re-start it
  * from where it left off.
  */
-void autonomous() {}
+void autonomous() {
+  drive(100,6.7);
+}
 //e
 /**
  * Runs the operator control code. This function will be started in its own task

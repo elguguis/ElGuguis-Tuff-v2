@@ -1,6 +1,7 @@
 #pragma once
 #include "pros/motors.hpp"
 #include "pros/motor_group.hpp"
+#include "pros/imu.hpp"
 #define ELEVATOR_CONVERSION_FACTOR 2.3125
 
 #define WHEEL_DIAMETER 3.25
@@ -8,6 +9,8 @@
 #define PI 3.141592653589793
 
 #define wheelCircumference (WHEEL_DIAMETER * PI)
+
+#define GEAR_RATIO 60/36
 
 extern pros::MotorGroup Elevator;
 
@@ -20,6 +23,8 @@ extern pros::Motor Funnel2;
 
 extern pros::MotorGroup left_mg;
 extern pros::MotorGroup right_mg;
+
+extern pros::IMU imu;
 
 
 enum class tower{

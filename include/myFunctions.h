@@ -22,3 +22,10 @@ void stop_gripper();
 
 void prepare_toggle();
 void toggle();
+
+//chassis maybe..?
+float in_to_deg(float inches);
+
+void stop_drive(void);
+
+void drive(float speeeeeeed,float time_seconds);
