@@ -11,6 +11,7 @@ FWDIR:=$(ROOT)/firmware
 BINDIR=$(ROOT)/bin
 SRCDIR=$(ROOT)/src
 INCDIR=$(ROOT)/include
+EXTRA_INCDIR += $(INCDIR)/liblvgl/core
 
 WARNFLAGS+=
 EXTRA_CFLAGS=
