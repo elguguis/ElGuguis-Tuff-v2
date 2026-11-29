@@ -15,7 +15,12 @@ extern pros::Motor Gripper;
 
 extern pros::Motor GripperPivot;
 
-extern pros::MotorGroup Funnel;
+extern pros::Motor Funnel1;
+extern pros::Motor Funnel2;
+
+extern pros::MotorGroup left_mg;
+extern pros::MotorGroup right_mg;
+
 
 enum class tower{
         SMALL,
@@ -35,8 +40,8 @@ extern tower actual_tower;
 extern level actual_level;
 
 const float INTAKE_ANGLE = 0;
-const float PLACE_ANGLE = -100;
-const float PLACE_ANGLE_INCLINED = -55;
+const float PLACE_ANGLE = -90;
+const float PLACE_ANGLE_INCLINED = -90;
 const float PREPARE_TOGGLE_ANGLE = -100;
 const float TOGGLE_ANGLE = -140;
 

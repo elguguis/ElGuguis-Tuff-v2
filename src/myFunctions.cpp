@@ -4,16 +4,16 @@
 #include "setup.h"
 #include <cmath>
 
-void intake(int funnel_speed, float gripper_speed){
+/*void intake(int funnel_speed, float gripper_speed){
     Funnel.move_velocity(funnel_speed);
     Gripper.move_velocity(gripper_speed);
 }
-
+*/
 void gripper_pivot_to(int degrees, float power){
-    GripperPivot.move_absolute(3*degrees, 200 * power);
+    GripperPivot.move_absolute(degrees, 200 * power);
 
 }
-
+/*
 void elevate_to_distance(float inches){
     //inches to degrees
     float degrees = ((inches * 360) / ELEVATOR_CONVERSION_FACTOR);
@@ -21,12 +21,18 @@ void elevate_to_distance(float inches){
 }
 
 void intake_mode(){
-    elevate_to_distance(0);
+    intake(580, 0);
+    gripper_pivot_to(-80, 0.5);
+    elevate_to_distance(5);
     gripper_pivot_to(0, 0.5);
     intake(580, 150);
 }
 
-
+void post_intake_mode(){
+    intake(580, 150);  
+    elevate_to_distance(1);
+}
+*/
 
 void elevate_level(tower tower, level level){
 
@@ -94,22 +100,22 @@ void elevate_level(tower tower, level level){
     }
 }
 
-
+/*
 void place_pin(void){
     pros::delay(500);
     Gripper.move_velocity(100);
 }
 
 void intake_in(){
-    elevate_to_distance(0);
-    gripper_pivot_to(INTAKE_ANGLE, 0.5);
     Funnel.move_velocity(600);
-    Gripper.move_voltage(-12000);
+    gripper_pivot_to(-80, 0.5);
+    elevate_to_distance(3);
 }
 
 void intake_hold(){
     Funnel.move_velocity(0);
     Gripper.move_velocity(-180);
+    gripper_pivot_to(INTAKE_ANGLE, 0.5);
 }
 
 void prepare_place(){
@@ -138,3 +144,4 @@ void prepare_toggle(){
 void toggle(){
     elevate_to_distance(5);
 }
+    */
