@@ -151,6 +151,6 @@ void drive(float speeeeeeed,float time_seconds){
     left_mg.move_velocity(speeeeeeed);
     right_mg.move_velocity(speeeeeeed);
     pros::delay(time_seconds*1000);
-    left_mg.move_velocity(0);
-    right_mg.move_velocity(0);
+    left_mg.brake();
+    right_mg.brake();
 }

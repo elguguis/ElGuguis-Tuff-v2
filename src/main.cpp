@@ -71,7 +71,7 @@ void competition_initialize() {}
  * from where it left off.
  */
 void autonomous() {
-  drive(100,6.7);
+  drive(100,5.67);
 }
 //e
 /**
