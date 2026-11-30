@@ -23,6 +23,7 @@ extern pros::Motor Funnel2;
 
 extern pros::MotorGroup left_mg;
 extern pros::MotorGroup right_mg;
+extern pros::MotorGroup chassis;
 
 extern pros::IMU imu;
 

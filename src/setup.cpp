@@ -1,6 +1,7 @@
 #include "setup.h"
 #include "pros/abstract_motor.hpp"
 #include "myFunctions.h"
+#include "pros/motor_group.hpp"
 
 pros::MotorGroup Elevator({13,-14}, pros::v5::MotorGears::red, pros::v5::MotorEncoderUnits::degrees);
 
